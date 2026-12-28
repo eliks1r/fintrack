@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260">
+  <rect width="480" height="260" fill="#e6f3e7"/><circle cx="405" cy="-10" r="140" fill="#d4ead5"/><circle cx="65" cy="235" r="110" fill="#d8eddb"/>
+  <rect x="95" y="79" width="288" height="131" rx="16" fill="#fff" opacity=".9"/><rect x="115" y="97" width="248" height="94" rx="11" fill="#f9fdf8" stroke="#c8e4cb"/>
+  <path d="M145 163l48-37 37 20 45-48 57 23" fill="none" stroke="#21855d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="330" cy="121" r="8" fill="#21855d"/><circle cx="394" cy="192" r="24" fill="#f8d985"/><text x="384" y="201" fill="#966d10" font-family="Arial" font-size="25" font-weight="700">₸</text>
+</svg>
